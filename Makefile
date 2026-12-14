@@ -2,7 +2,7 @@ SITE ?= ../www-maxpdotnet
 PUBLISH ?= ../system/bin/publish-project
 PORT ?= 8000
 
-.PHONY: build site preview deploy-staging deploy-prod deploy-status rollback
+.PHONY: build site preview deploy-staging deploy-prod deploy-status rollback prune-check prune
 
 build: node_modules/.bin/tsc
 	python3 build.py
@@ -28,5 +28,5 @@ deploy-prod:
 deploy-status:
 	"$(PUBLISH)" math status
 
-rollback:
-	"$(PUBLISH)" math rollback
+rollback prune-check prune:
+	"$(PUBLISH)" math $@

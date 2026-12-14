@@ -28,6 +28,11 @@ below.
 | `make deploy-status` | Show the current staging, production and previous production release hashes. |
 | `make deploy-prod` | Promote the current staging release to <https://maxp.net/math/> without rebuilding. |
 | `make rollback` | Swap production with the previous promoted release. Staging stays put. |
+| `make prune-check` | List unreferenced releases on the server without removing them. |
+| `make prune` | Run the same cleanup that follows staging and promotion. |
+
+Successful staging uploads and promotions keep only the releases linked
+by `staging`, `production` and `previous`. Rollback goes back one release.
 
 Check the staging hash again if anyone might have staged another build since
 your review. A rollback needs two distinct production releases. It affects
