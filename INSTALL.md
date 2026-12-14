@@ -12,12 +12,16 @@ the diff, run `make personal` there. That playbook creates `/var/www/math`
 and configures the authenticated staging route. The check alone leaves
 the server unchanged.
 
-Run `make deploy-includes-staging` in `../www-maxpdotnet` before the first
-Math staging upload. After testing, run `make deploy-includes-prod` in
-`../www-maxpdotnet` and `make deploy-prod` in Math. Finish with
-`make maxpdotnet-check` and `make maxpdotnet` in `../system/ansible` to
-switch the production route. Subsequent releases need only the commands
-below.
+If the main site has no release yet, stage it from `../www-maxpdotnet`
+before staging Math. Run `make deploy-staging` here and test the demos.
+Promote the main site first if its shared assets changed, then run
+`make deploy-prod` here. Math checks that the staging and production
+copies of `site.css`, `footer.html` and `e.js` under `/includes/` match.
+
+Finish with `make maxpdotnet-check` and `make maxpdotnet` in
+`../system/ansible` to enable the production route. This also activates
+a promoted main site on first rollout. Subsequent Math releases need
+only the commands below.
 
 ## Routine updates
 
