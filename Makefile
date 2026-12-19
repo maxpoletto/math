@@ -13,7 +13,7 @@ node_modules/.bin/tsc: package.json package-lock.json
 
 # Only the maxp.net version needs a sibling checkout.
 site: build
-	python3 "$(SITE)/scripts/integrate-math.py" build
+	python3 "$(SITE)/scripts/integrate-project.py" build math
 
 preview: site
 	@echo "Open http://127.0.0.1:$(PORT)/math/"

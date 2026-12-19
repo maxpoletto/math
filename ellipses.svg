@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -120 360 240">
+  <rect x="-180" y="-120" width="360" height="240" fill="#efeaf4"/>
+  <g fill="none" stroke="#674495" stroke-width=".85">
+    <g id="six">
+      <ellipse id="oval" rx="106" ry="30"/>
+      <use href="#oval" transform="rotate(5)"/>
+      <use href="#oval" transform="rotate(10)"/>
+      <use href="#oval" transform="rotate(15)"/>
+      <use href="#oval" transform="rotate(20)"/>
+      <use href="#oval" transform="rotate(25)"/>
+    </g>
+    <use href="#six" transform="rotate(30)"/>
+    <use href="#six" transform="rotate(60)"/>
+    <use href="#six" transform="rotate(90)"/>
+    <use href="#six" transform="rotate(120)"/>
+    <use href="#six" transform="rotate(150)"/>
+  </g>
+</svg>
