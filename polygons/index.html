@@ -8,39 +8,25 @@
     <link rel="stylesheet" href="style.css">
     <script src="poly.js" defer></script>
 </head>
-<body>
-    <div class="container">
+<body class="article-page">
+    <main>
         <h1>Approximating π</h1>
         <div class="controls">
             <div class="control-group">
                 <label for="nvert">Vertices:</label>
-                <input type="range" class="slider" id="nvert" min="3" max="200" value="3">
-                <span class="value" id='nv'></span>
+                <input type="range" id="nvert" min="3" max="200" value="3">
+                <output for="nvert" id="nv"></output>
             </div>
-            <div class="control-group">
-                <div class="outputs">
-                  <div class="output">
-                      <span class="label">Area:</span> <span class="value" id='area'></span>
-                  </div>
-                  <div class="output">
-                      <span class="label">Perimeter:</span> <span class="value" id='peri'></span>
-                  </div>
-                  <div class="output">
-                      <span class="label">Area÷perimeter:</span> <span class="value" id='ratio1'></span>
-                  </div>
-                  <div class="output">
-                      <span class="label">Perimeter÷diameter(*):</span> <span class="value" id='ratio2'></span>
-                  </div>
-                </div>
+            <div class="outputs">
+                <label>Area: <output for="nvert" id="area"></output></label>
+                <label>Perimeter: <output for="nvert" id="peri"></output></label>
+                <label>Area÷perimeter: <output for="nvert" id="ratio1"></output></label>
+                <label>Perimeter÷diameter(*): <output for="nvert" id="ratio2"></output></label>
             </div>
-            <div class="control-group">
-                <p class="footnote">
-                    (*) Diameter of circumscribing circle.
-                </p>
-            </div>
+            <p class="footnote">(*) Diameter of circumscribing circle.</p>
         </div>
         <canvas id="canvas"></canvas>
-    </div>
+    </main>
 </body>
 
 </html>

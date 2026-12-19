@@ -9,27 +9,27 @@
   <script src="flower.js" defer></script>
 </head>
 
-<body>
-  <div class="container">
+<body class="article-page">
+  <main>
     <h1>Flower Patterns</h1>
     <div class="controls">
       <div class="control-group">
         <label for="points">Points:</label>
-        <input type="range" class="slider" id="points" min="1" max="2000" value="500">
-        <span id='points_span'></span>
+        <input type="range" id="points" min="1" max="2000" value="500">
+        <output for="points" id="points_span"></output>
       </div>
       <div class="control-group">
         <label for="angle">Angle (°):</label>
-        <input type="range" class="slider" id="angle" min="1" max="360" value="15">
-        <span id='angle_span'></span>
+        <input type="range" id="angle" min="1" max="360" value="15">
+        <output for="angle" id="angle_span"></output>
       </div>
       <div class="control-group">
         <label for="color">Color:</label>
-        <input type="checkbox" id="color" checked="true">
+        <input type="checkbox" id="color" checked>
       </div>
     </div>
     <canvas id="canvas"></canvas>
-  </div>
+  </main>
 </body>
 
 </html>

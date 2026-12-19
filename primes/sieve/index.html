@@ -6,15 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sieve of Eratosthenes</title>
   <link rel="stylesheet" href="../../math-viz.css">
-  <style>
-    .control-group:last-child {
-      margin-left: auto;
-    }
-  </style>
 </head>
 
-<body>
-  <div class="container">
+<body class="article-page">
+  <main>
     <h1>Sieve of Eratosthenes</h1>
     <div class="controls">
       <div class="control-group">
@@ -23,18 +18,16 @@
       </div>
       <div class="control-group">
         <label for="delay">Delay:</label>
-        <input type="range" class="slider" id="delay" min="0" max="100" value="0">
+        <input type="range" id="delay" min="0" max="100" value="0">
       </div>
       <div class="control-group">
         <label for="color">Color:</label>
         <input type="checkbox" id="color" checked>
       </div>
-      <div class="control-group">
-        <button class="button" id="runSieve" onclick="runSieve()">Run sieve</button>
-      </div>
+      <button id="runSieve" onclick="runSieve()">Run sieve</button>
     </div>
     <canvas id="canvas"></canvas>
-  </div>
+  </main>
   <script src="sieve.js" defer></script>
 </body>
 

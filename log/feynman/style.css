@@ -1,27 +1,31 @@
-p {
-    padding: 0px 20px;
+#inputNumber {
+  flex: 1 1 8rem;
+  min-width: 0;
 }
 
-button {
-    margin-left: 10px;
+@media (max-width: 30rem) {
+  .controls label {
+    flex-basis: 100%;
+  }
+}
+
+.results {
+  overflow-x: auto;
 }
 
 .result-table {
-    border-collapse: collapse;
-    border: 1px solid darkgray;
-    margin-left: 20px;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.result-table thead th {
-    font-weight: bold;
+.result-table th, .result-table td {
+  text-align: left;
+  padding: 0.4em 0;
+  border-bottom: 1px solid var(--rule);
 }
 
-.result-table th,
-.result-table td {
-    padding: 8px;
-    border: 1px solid darkgray;
-}
-
-.result-table td:last-child, .result-table th:last-child {
-    text-align: right;
+.result-table :is(th, td):last-child {
+  padding-left: 1em;
+  text-align: right;
 }

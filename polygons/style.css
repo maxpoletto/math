@@ -1,51 +1,26 @@
-.footnote {
-    font-size: 0.8em;
-    font-style: italic;
-    margin-top: 0;
-    margin-bottom: 0;
-}
-#nv {
-    min-width: 1.5em;
-}
-.value {
-    min-width: 4em;
-    text-align: right;
-}
 .controls {
-    flex-direction: column;
-    align-items: flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
 }
 
-.control-group {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    text-align: left;
-}
 .outputs {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: flex-start;
-}
-.output {
-    margin: 0px 20px 0px 0px;
-    display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-}
-.label {
-    font-weight: bold;
-    color: #555;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 0.25rem 2rem;
 }
 
-canvas, #canvas {
-    max-height: calc(100vh - 300px);
-    max-width: calc(100vh - 300px);
+.outputs label {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
 }
-@media (max-width: 800px) {
-    canvas, #canvas {
-        max-height: calc(100vh - 400px);
-        max-width: calc(100vh - 400px);
-    }
+
+.footnote {
+  margin: 0;
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+canvas {
+  width: min(100%, max(18rem, 100vh - 22rem));
 }
